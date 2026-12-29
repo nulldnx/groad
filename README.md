@@ -2,6 +2,8 @@
 
 Carrera retro estilo *Road Fighter* en **C puro TrueColor (24-bit)** con paleta **Gruvbox Material** (`#282828`), solo ASCII y sin flags.
 
+![groad](assets/preview.png)
+
 ## Compilar e instalar
 
 ```bash
